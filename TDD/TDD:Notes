@@ -1,0 +1,20 @@
+*A test-first approach will allow us to think through the desired behavior and expected outputs.
+o Assert keyword in Python is used to write test cases and confirm that the program conditions evaluates to True.
+o It allows you to validate the behaviour and outputs of your code.
+When an assert statement fails, it raises an AssertionError, signaling  an issue with the code.
+assert in (assert 1 + 1 == 2) - assert checks if the condition that follows it is true. if the condition is true, the program continues to run. if the condition is false, the program stops and throws an AssertionError.
+TDD involves writing a failing test first.
+
+----- Pytest -----
+-- Unit tests are a form of automated tests - this simply means that the test plan is executed by a script rather than manually by a human. They serve as the first level of software testing and are typically written in the form of functions that validate the behavior of various functionalities within a software program. 
+-- The idea behind these tests is to permit developers to isolate the smallest unit of code that makes logical sense and test that it behaves as expected.
+
+-- Preserves Resources --
+helps developers catch bugs during software construction stage. Preserve costs by not having to fix.
+
+-- Extra documentation --
+extra layer of living documentation for your software product.
+
+----- Unittesting -----
+Unit testing makes your code future-proof since you anticipate the cases where your code could potentially fail or produce a bug.
+The best ways to write unit tests for your code is to first start with the smallest testable unit your code could possibly have, then move on to other units and see how that smallest unit interacts with other units, this way you could build up a comprehensive unit test for your applications.
